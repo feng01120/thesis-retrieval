@@ -1,6 +1,6 @@
 # thesis-retrieval · 论文检索
 
-作者：烬羽鱼（GitHub [@feng01120](https://github.com/feng01120)）
+作者：烬羽鱼（GitHub [@feng01120](https://github.com/feng01120) · 抖音 Zxcdwer0）
 
 一个给 AI 助手用的「中文学术文献检索 + 题录整理」技能包。默认用浏览器打开 [PubScholar 公益学术平台](https://pubscholar.cn)（中科院建设）检索，把结果页题录整理成 CSV；同时支持 OpenSign（清华 OA 平台）与国家哲学社会科学文献中心。
 
@@ -54,4 +54,4 @@ cn-literature-search/
 
 ## 署名
 
-作者：烬羽鱼 · [@feng01120](https://github.com/feng01120)。自由使用与修改，转发请保留署名。
+作者：烬羽鱼 · GitHub [@feng01120](https://github.com/feng01120) · 抖音号 Zxcdwer0。自由使用与修改，转发请保留署名。
